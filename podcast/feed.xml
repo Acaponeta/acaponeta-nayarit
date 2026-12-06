@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Podcast Acaponeta</title>
+    <link>https://acaponeta.github.io/acaponeta-nayarit/podcast/</link>
+    <description>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
+    <language>es-MX</language>
+    <lastBuildDate>Sat, 05 Dec 2026 19:13:50 -0700</lastBuildDate>
+    <itunes:author>Ing. Francisco Piña Herrera</itunes:author>
+    <itunes:summary>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</itunes:summary>
+    <itunes:image href="https://acaponeta.github.io/acaponeta-nayarit/podcast/cover.jpg" />
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:category text="History" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Colegio Buenaventura O&#x27;Connor: su historia</title>
+      <description>La historia del Colegio Buenaventura O&#x27;Connor de Acaponeta: su nombre, su edificio junto a la parroquia y lo que se sabe y lo que no se pudo verificar.</description>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/09-colegio-buenaventura-oconnor.mp3" length="3206629" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/09-colegio-buenaventura-oconnor.mp3</guid>
+      <itunes:duration>401</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La Gardenia Madre</title>
+      <description>Un cuento para Ali Fernanda, Miranda Carolina, Helena y Francisco Eduardo, con su abuela Alicia. Episodio especial.</description>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/08-la-gardenia-madre.mp3" length="2470117" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/08-la-gardenia-madre.mp3</guid>
+      <itunes:duration>309</itunes:duration>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Guillermo Llanos Delgado: vida y obras literarias</title>
+      <description>La vida y la obra del poeta y periodista Guillermo Llanos Delgado, motor del Festival Cultural e Hijo Predilecto de Acaponeta.</description>
+      <pubDate>Fri, 20 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/07-guillermo-llanos-delgado.mp3" length="6406501" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/07-guillermo-llanos-delgado.mp3</guid>
+      <itunes:duration>801</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acaponeta y la Revolución mexicana</title>
+      <description>Acaponeta en la Revolución mexicana: el tren, la toma de la plaza en 1911, los hermanos Espinosa y el camino a la creación del estado de Nayarit.</description>
+      <pubDate>Thu, 19 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/06-revolucion-mexicana.mp3" length="5007397" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/06-revolucion-mexicana.mp3</guid>
+      <itunes:duration>626</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acaponeta: la historia del Festival Cultural</title>
+      <description>La historia del Festival Cultural de Acaponeta desde su primera edición en 1974: el Ateneo Cultural Acaponetense, los Juegos Florales y cincuenta años de cultura.</description>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/05-historia-del-festival-cultural.mp3" length="5912869" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/05-historia-del-festival-cultural.mp3</guid>
+      <itunes:duration>739</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acaponeta: su historia prehispánica a fondo</title>
+      <description>Investigación a fondo sobre la historia prehispánica de la región: el Señorío de Aztatlán, El Calón, los petroglifos de El Resbalón y los pueblos que habitaron estas tierras. Con las fuentes verificadas.</description>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/04-historia-prehispanica-a-fondo.mp3" length="6442789" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/04-historia-prehispanica-a-fondo.mp3</guid>
+      <itunes:duration>805</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acaponeta: la historia de sus barrios</title>
+      <description>La historia de los barrios de Acaponeta: sus nombres, sus calles y su gente.</description>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/03-historia-de-sus-barrios.mp3" length="2374885" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/03-historia-de-sus-barrios.mp3</guid>
+      <itunes:duration>297</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Economía circular: del residuo al recurso</title>
+      <description>Qué es la economía circular y cómo aprovechar los residuos en casa y en Acaponeta: del residuo al recurso.</description>
+      <pubDate>Mon, 16 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/02-economia-circular.mp3" length="2370085" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/02-economia-circular.mp3</guid>
+      <itunes:duration>296</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Acaponeta: cómo se gobierna un municipio</title>
+      <description>Episodio piloto: cómo se gobierna un municipio, qué hace el ayuntamiento y cómo participa la gente. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
+      <pubDate>Sun, 15 Nov 2026 12:00:00 -0700</pubDate>
+      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/01-como-se-gobierna-un-municipio.mp3" length="1633765" type="audio/mpeg" />
+      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/01-como-se-gobierna-un-municipio.mp3</guid>
+      <itunes:duration>204</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
