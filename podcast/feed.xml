@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Podcast Acaponeta</title>
+    <title>Podcast desde Acaponeta con el Ing. Francisco Piña Herrera</title>
     <link>https://acaponeta.github.io/acaponeta-nayarit/podcast/</link>
     <description>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
     <language>es-MX</language>
-    <lastBuildDate>Sat, 05 Dec 2026 19:13:50 -0700</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:23:18 -0700</lastBuildDate>
     <itunes:author>Ing. Francisco Piña Herrera</itunes:author>
     <itunes:summary>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</itunes:summary>
     <itunes:image href="https://acaponeta.github.io/acaponeta-nayarit/podcast/cover.jpg" />
