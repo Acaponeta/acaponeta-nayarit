@@ -5,8 +5,13 @@
     <link>https://acaponeta.github.io/acaponeta-nayarit/podcast/</link>
     <description>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
     <language>es-MX</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:30:40 -0700</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:03:17 -0700</lastBuildDate>
     <itunes:author>Ing. Francisco Piña Herrera</itunes:author>
+    <itunes:owner>
+      <itunes:name>Ing. Francisco Piña Herrera</itunes:name>
+      <itunes:email>franciscopinaherrera@gmail.com</itunes:email>
+    </itunes:owner>
+    <managingEditor>franciscopinaherrera@gmail.com (Ing. Francisco Piña Herrera)</managingEditor>
     <itunes:summary>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</itunes:summary>
     <itunes:image href="https://acaponeta.github.io/acaponeta-nayarit/podcast/cover.jpg" />
     <itunes:category text="Society &amp; Culture" />
