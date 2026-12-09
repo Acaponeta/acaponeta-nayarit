@@ -5,7 +5,7 @@
     <link>https://acaponeta.github.io/acaponeta-nayarit/podcast/</link>
     <description>Historias, cultura y gobierno municipal de Acaponeta, Nayarit. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
     <language>es-MX</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:03:17 -0700</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:03:07 -0700</lastBuildDate>
     <itunes:author>Ing. Francisco Piña Herrera</itunes:author>
     <itunes:owner>
       <itunes:name>Ing. Francisco Piña Herrera</itunes:name>
@@ -85,16 +85,6 @@
       <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/02-economia-circular.mp3" length="2370085" type="audio/mpeg" />
       <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/02-economia-circular.mp3</guid>
       <itunes:duration>296</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Acaponeta: cómo se gobierna un municipio</title>
-      <description>Episodio piloto: cómo se gobierna un municipio, qué hace el ayuntamiento y cómo participa la gente. Con las voces de Muse y Alex. Una aportación del Ing. Francisco Piña Herrera.</description>
-      <pubDate>Sun, 15 Nov 2026 12:00:00 -0700</pubDate>
-      <enclosure url="https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/01-como-se-gobierna-un-municipio.mp3" length="1633765" type="audio/mpeg" />
-      <guid isPermaLink="true">https://acaponeta.github.io/acaponeta-nayarit/podcast/episodios/01-como-se-gobierna-un-municipio.mp3</guid>
-      <itunes:duration>204</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
