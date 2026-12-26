@@ -180,6 +180,42 @@
       .weather-city p { margin: 0.15rem 0 0; color: var(--ink-soft); font-size: 0.9rem; }
       .weather-strip .w-src { margin: 0.6rem 0 0; font-size: 0.8rem; color: var(--ink-faint); }
 
+      /* El clima de la semana: pronóstico de 5 días junto al clima de hoy */
+      .forecast { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: 0.9rem; }
+      .forecast .f-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.2rem 1rem; margin: 0 0 0.2rem; }
+      .forecast .f-title { font-weight: 700; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); }
+      .forecast .f-range { font-size: 0.85rem; color: var(--ink-faint); }
+      .f-grid { display: grid; grid-template-columns: 1fr; gap: 0.9rem; }
+      @media (min-width: 760px) { .f-grid { grid-template-columns: 1fr 1fr; } }
+      .f-city h4 { margin: 0.5rem 0 0.45rem; font-family: "Newsreader", Georgia, serif; font-size: 1.08rem; }
+      .f-days { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.45rem; }
+      .f-day { border: 1px solid var(--line); border-radius: 6px; background: var(--paper); padding: 0.55rem 0.3rem; text-align: center; }
+      .f-day .d-name { display: block; font-weight: 700; font-size: 0.85rem; }
+      .f-day .d-date { display: block; font-size: 0.78rem; color: var(--ink-faint); }
+      .f-day .d-temp { font-weight: 700; font-size: 1.02rem; margin: 0.3rem 0 0.1rem; }
+      .f-day .d-temp span { font-weight: 400; color: var(--ink-soft); font-size: 0.88rem; }
+      .f-day .d-cond { font-size: 0.8rem; color: var(--ink-soft); margin: 0; }
+      .f-day .d-rain { font-size: 0.75rem; color: var(--ink-faint); margin: 0.1rem 0 0; }
+      @media (max-width: 520px) {
+        .f-days { gap: 0.32rem; }
+        .f-day { padding: 0.45rem 0.15rem; }
+        .f-day .d-temp { font-size: 0.92rem; }
+        .f-day .d-cond { font-size: 0.74rem; }
+      }
+
+      /* Cumpleaños y santoral del día */
+      section.news.santoral > h2 { color: var(--accent); border-bottom-color: var(--accent); }
+      section.news.santoral .card { border-top: 3px solid var(--accent); }
+      .santoral .cumple {
+        background: var(--chip-bg);
+        border-radius: 6px;
+        padding: 0.8rem 1rem;
+        font-size: calc(1rem * var(--note-scale));
+        color: var(--ink) !important;
+        margin: 0 0 0.75rem;
+        flex: none;
+      }
+
       .prices-strip {
         margin-top: 1rem;
         background: var(--surface);
@@ -970,11 +1006,11 @@
 
       <!-- Botones grandes para compartir la edición completa: actualizar el texto breve cada mañana con la nota principal del día. -->
       <nav class="share-edition" aria-label="Compartir esta edición">
-        <a class="share-big wa" href="https://wa.me/?text=Portal%20de%20Noticias%20de%20Nayarit%2C%20s%C3%A1bado%2026%20de%20diciembre%20de%202026%3A%20Morena%20suma%20seis%20coordinaciones%20municipales%20aprobadas%20en%20Nayarit%3B%20cinco%20registros%20del%2025%20de%20diciembre%20se%20suman%20a%20Bah%C3%ADa%20de%20Banderas%3A%20Tepic%2C%20Compostela%2C%20San%20Blas%2C%20Acaponeta%20y%20Rosamorada.%20Comp%C3%A1rtelo%20y%20suscr%C3%ADbete%20a%20mi%20canal%20de%20YouTube%3A%20https%3A%2F%2Fwww.youtube.com%2F%40franciscopinaherrera%0Ahttps%3A%2F%2Fmuse.ai%2Fs%2Fportal-de-noticias-de-nayarit-xmr6xhumfyxyvxe%2Frn7TJeAspUHN3q5HXMT3Y-l0o7scZJ_rgmIxqqTvUJU" target="_blank" rel="noopener">
+        <a class="share-big wa" href="https://wa.me/?text=Portal%20de%20Noticias%20de%20Nayarit%2C%20s%C3%A1bado%2026%20de%20diciembre%20de%202026%3A%20Morena%20suma%20seis%20coordinaciones%20municipales%20aprobadas%20en%20Nayarit%3B%20cinco%20registros%20del%2025%20de%20diciembre%20se%20suman%20a%20Bah%C3%ADa%20de%20Banderas%3A%20Tepic%2C%20Compostela%2C%20San%20Blas%2C%20Acaponeta%20y%20Rosamorada.%20Lo%20%C3%BAltimo%2C%20actualizado%20al%20mediod%C3%ADa%20con%204%20notas%20nuevas%3A%20volcadura%20en%20la%2015D%2C%20tramo%20Rosamorada%E2%80%93Acaponeta%3B%20presunto%20feminicidio%20en%20Tepic%3B%20llamado%20a%20vacunarse%20contra%20enfermedades%20respiratorias%3B%20y%20sentencia%20de%207%20a%C3%B1os%20y%20medio%20de%20prisi%C3%B3n%20a%20Roberto%20Sandoval.%20Comp%C3%A1rtelo%20y%20suscr%C3%ADbete%20a%20mi%20canal%20de%20YouTube%3A%20https%3A%2F%2Fwww.youtube.com%2F%40franciscopinaherrera%0Ahttps%3A%2F%2Fmuse.ai%2Fs%2Fportal-de-noticias-de-nayarit-xmr6xhumfyxyvxe%2Frn7TJeAspUHN3q5HXMT3Y-l0o7scZJ_rgmIxqqTvUJU" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.25-8.25 8.25zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29z"/></svg>
           <span>Compartir por WhatsApp</span>
         </a>
-        <a class="share-big fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmuse.ai%2Fs%2Fportal-de-noticias-de-nayarit-xmr6xhumfyxyvxe%2Frn7TJeAspUHN3q5HXMT3Y-l0o7scZJ_rgmIxqqTvUJU&amp;quote=Portal%20de%20Noticias%20de%20Nayarit%2C%20s%C3%A1bado%2026%20de%20diciembre%20de%202026%3A%20Morena%20suma%20seis%20coordinaciones%20municipales%20aprobadas%20en%20Nayarit%3B%20cinco%20registros%20del%2025%20de%20diciembre%20se%20suman%20a%20Bah%C3%ADa%20de%20Banderas%3A%20Tepic%2C%20Compostela%2C%20San%20Blas%2C%20Acaponeta%20y%20Rosamorada.%20Comp%C3%A1rtelo%20y%20suscr%C3%ADbete%20a%20mi%20canal%20de%20YouTube%3A%20https%3A%2F%2Fwww.youtube.com%2F%40franciscopinaherrera" target="_blank" rel="noopener">
+        <a class="share-big fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fmuse.ai%2Fs%2Fportal-de-noticias-de-nayarit-xmr6xhumfyxyvxe%2Frn7TJeAspUHN3q5HXMT3Y-l0o7scZJ_rgmIxqqTvUJU&amp;quote=Portal%20de%20Noticias%20de%20Nayarit%2C%20s%C3%A1bado%2026%20de%20diciembre%20de%202026%3A%20Morena%20suma%20seis%20coordinaciones%20municipales%20aprobadas%20en%20Nayarit%3B%20cinco%20registros%20del%2025%20de%20diciembre%20se%20suman%20a%20Bah%C3%ADa%20de%20Banderas%3A%20Tepic%2C%20Compostela%2C%20San%20Blas%2C%20Acaponeta%20y%20Rosamorada.%20Lo%20%C3%BAltimo%2C%20actualizado%20al%20mediod%C3%ADa%20con%204%20notas%20nuevas%3A%20volcadura%20en%20la%2015D%2C%20tramo%20Rosamorada%E2%80%93Acaponeta%3B%20presunto%20feminicidio%20en%20Tepic%3B%20llamado%20a%20vacunarse%20contra%20enfermedades%20respiratorias%3B%20y%20sentencia%20de%207%20a%C3%B1os%20y%20medio%20de%20prisi%C3%B3n%20a%20Roberto%20Sandoval.%20Comp%C3%A1rtelo%20y%20suscr%C3%ADbete%20a%20mi%20canal%20de%20YouTube%3A%20https%3A%2F%2Fwww.youtube.com%2F%40franciscopinaherrera" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg>
           <span>Compartir en Facebook</span>
         </a>
@@ -1002,7 +1038,44 @@
             <p>Soleado · Probabilidad de lluvia: 0%</p>
           </div>
         </div>
-        <p class="w-src">Pronóstico consultado esta mañana, sábado 26 de diciembre de 2026, en weather.com. Se actualiza cada mañana en la compilación de la edición.</p>
+        <!--
+          El clima de la semana: pronóstico de los próximos 5 días para
+          Acaponeta y Tepic, junto al clima de hoy. Se renueva cada mañana
+          en la compilación diaria consultando weather.com (u otra fuente
+          verificable, indicada en la línea de fuente): máxima/mínima,
+          condición y probabilidad de lluvia por día. Si un valor no se
+          puede verificar esa mañana, se omite en lugar de inventarlo o
+          de repetir el pronóstico del día anterior.
+        -->
+        <div class="forecast" aria-label="El clima de la semana">
+          <div class="f-head">
+            <span class="f-title">El clima de la semana</span>
+            <span class="f-range">Próximos 5 días · Domingo 27 al jueves 31 de diciembre de 2026</span>
+          </div>
+          <div class="f-grid">
+            <div class="f-city">
+              <h4>Acaponeta</h4>
+              <ul class="f-days">
+                <li class="f-day"><span class="d-name">Dom</span><span class="d-date">27 dic</span><p class="d-temp">33° <span>/ 15 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Lun</span><span class="d-date">28 dic</span><p class="d-temp">31° <span>/ 16 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Mar</span><span class="d-date">29 dic</span><p class="d-temp">29° <span>/ 15 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Mié</span><span class="d-date">30 dic</span><p class="d-temp">30° <span>/ 14 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Jue</span><span class="d-date">31 dic</span><p class="d-temp">30° <span>/ 15 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+              </ul>
+            </div>
+            <div class="f-city">
+              <h4>Tepic</h4>
+              <ul class="f-days">
+                <li class="f-day"><span class="d-name">Dom</span><span class="d-date">27 dic</span><p class="d-temp">28° <span>/ 13 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Lun</span><span class="d-date">28 dic</span><p class="d-temp">27° <span>/ 11 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 10%</p></li>
+                <li class="f-day"><span class="d-name">Mar</span><span class="d-date">29 dic</span><p class="d-temp">24° <span>/ 12 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Mié</span><span class="d-date">30 dic</span><p class="d-temp">26° <span>/ 11 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+                <li class="f-day"><span class="d-name">Jue</span><span class="d-date">31 dic</span><p class="d-temp">27° <span>/ 12 °C</span></p><p class="d-cond">Soleado</p><p class="d-rain">Lluvia: 0%</p></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="w-src">Clima de hoy consultado esta mañana y pronóstico de la semana consultado hoy, sábado 26 de diciembre de 2026, en weather.com (<a href="https://weather.com/mx/nay/city/acaponeta/tenday" target="_blank" rel="noopener">Acaponeta</a> · <a href="https://weather.com/mx/nay/city/tepic/tenday" target="_blank" rel="noopener">Tepic</a>). Temperaturas máxima/mínima por día; el pronóstico puede cambiar. Se actualiza cada mañana en la compilación de la edición.</p>
       </div>
 
       <div class="prices-strip" aria-label="Precios de hoy">
@@ -1091,8 +1164,34 @@
 
 
       <section class="lo-ultimo" aria-label="Lo último">
-        <h2>Lo último</h2>
-        <p>Esta sección se actualiza al mediodía con lo último del día.</p>
+        <h2><span class="lu-tag">Actualizado al mediodía · Sábado 26 de diciembre de 2026</span>Lo último</h2>
+        <p>Notas nuevas de hoy, publicadas después de la edición de la mañana. Horas aproximadas de publicación, hora de Acaponeta.</p>
+        <div class="lu-grid">
+          <article class="card" data-cat="nota-roja" data-text="volcadura en la 15d tepic mazatlan deja un muerto y lesionados camioneta de pasajeros volco km 107 autopista federal tramo rosamorada acaponeta nayarit circulacion cerrada ecos del nayar 26 de diciembre">
+            <h3>Volcadura en la 15D Tepic–Mazatlán deja un muerto y lesionados</h3>
+            <p>Una camioneta de pasajeros volcó hacia las 8:25 de la mañana de este sábado en el km 107 de la autopista federal 15D, tramo Rosamorada–Acaponeta, Nayarit, con saldo preliminar de una persona sin vida y varias lesionadas; la circulación quedó cerrada en ambos carriles en ese tramo y se pidió extremar precauciones.</p>
+            <div class="meta"><span class="src">Ecos del Nayar</span><span>26 de diciembre de 2026 · ~10:13 h</span></div>
+            <a class="read-link" href="https://ecosdelnayar.com/2026/12/26/volcadura-en-la-15d-tepic-mazatlan-deja-un-muerto-y-lesionados/" target="_blank" rel="noopener">Leer la nota en Ecos del Nayar →</a>
+          </article>
+          <article class="card" data-cat="nota-roja" data-text="detienen a empleado del gobierno de nayarit por presunto feminicidio de su pareja en tepic mujer localizada sin vida colonia cuba fiscalia protocolo de feminicidio telediario 26 de diciembre">
+            <h3>Detienen a empleado del gobierno de Nayarit por presunto feminicidio de su pareja en Tepic</h3>
+            <p>Una mujer fue localizada sin vida la madrugada de este sábado en un domicilio de la colonia Cuba, en Tepic, Nayarit; la Fiscalía General del Estado investiga bajo el protocolo de feminicidio y la pareja sentimental de la víctima quedó detenida como presunto responsable.</p>
+            <div class="meta"><span class="src">Telediario</span><span>26 de diciembre de 2026 · ~9:36 h</span></div>
+            <a class="read-link" href="https://www.telediario.mx/policia/empleado-estatal-de-nayarit-es-detenido-por-presunto-feminicidio" target="_blank" rel="noopener">Leer la nota en Telediario →</a>
+          </article>
+          <article class="card" data-cat="sociedad" data-text="preocupa enfermedades respiratorias en nayarit piden autoridades vacunarse frente frio numero 14 influenza covid 19 neumococo menores adultos mayores embarazadas enfermedades cronicas meganoticias 26 de diciembre">
+            <h3>Preocupa enfermedades respiratorias en Nayarit, piden autoridades vacunarse</h3>
+            <p>Ante el frente frío número 14, el Gobierno de Nayarit llamó a protegerse y vacunarse contra influenza, COVID-19 y neumococo en las unidades del sector salud, con especial atención a menores de cinco años, adultos mayores, embarazadas y personas con enfermedades crónicas.</p>
+            <div class="meta"><span class="src">Meganoticias</span><span>26 de diciembre de 2026 · ~10:06 h</span></div>
+            <a class="read-link" href="https://www.meganoticias.mx/cdmx/noticia/preocupa-enfermedades-respiratorias-en-nayarit-piden-autoridades-vacunarse/801434" target="_blank" rel="noopener">Leer la nota en Meganoticias →</a>
+          </article>
+          <article class="card" data-cat="politica" data-text="roberto sandoval ex gobernador de nayarit es sentenciado a 7 anos y medio de prision por lavado de dinero juez federal operaciones con recursos de procedencia ilicita fgr apelara la jornada 26 de diciembre">
+            <h3>Roberto Sandoval, ex gobernador de Nayarit, es sentenciado a 7 años y medio de prisión por lavado de dinero</h3>
+            <p>Un juez federal sentenció a siete años y seis meses de prisión al ex gobernador de Nayarit, Roberto Sandoval Castañeda, por operaciones con recursos de procedencia ilícita, y la FGR anunció que apelará para buscar una pena mayor.</p>
+            <div class="meta"><span class="src">La Jornada</span><span>26 de diciembre de 2026 · ~11:48 h</span></div>
+            <a class="read-link" href="https://www.jornada.com.mx/noticia/2026/12/26/politica/roberto-sandoval-ex-gobernador-de-nayarit-es-sentenciado-a-7-anos-y-medio-de-prision-por-lavado-de-dinero" target="_blank" rel="noopener">Leer la nota en La Jornada →</a>
+          </article>
+        </div>
       </section>
 
       <!-- Videos del día: hoy, sábado 26 de diciembre de 2026, no hay videos de hoy verificados de canales de medios reales, por lo que la sección «Videos del día» queda oculta en esta edición. -->
@@ -1132,6 +1231,7 @@ Que te vigila...»</blockquote>
           <button class="chip" data-filter="deportes" aria-pressed="false">Deportes</button>
           <button class="chip" data-filter="salud" aria-pressed="false">Vida saludable</button>
           <button class="chip" data-filter="agenda" aria-pressed="false">Agenda</button>
+          <button class="chip" data-filter="santoral" aria-pressed="false">Santoral</button>
           <button class="chip" data-filter="avisos" aria-pressed="false">Avisos</button>
           <button class="chip" data-filter="videos" aria-pressed="false">Videos</button>
           <button class="chip" data-filter="sopa" aria-pressed="false">Sopa de letras</button>
@@ -1159,6 +1259,29 @@ Que te vigila...»</blockquote>
         </div>
         <a class="read-link" href="https://ntv.com.mx/2026/12/25/morena-suma-seis-coordinaciones-municipales-aprobadas-en-nayarit/" target="_blank" rel="noopener">Leer la nota en NTV →</a>
       </article>
+
+      <!--
+        Cumpleaños y santoral del día: se renueva cada mañana en la
+        compilación diaria con el santoral católico de la fecha de la
+        edición, solo con datos verificados en una fuente del santoral
+        (indicada en la tarjeta) y un saludo breve para quienes cumplen
+        años ese día. Nunca inventar santos ni fechas; si el santoral
+        del día no se puede verificar, se omite la sección completa.
+        Conserva su chip de filtro «Santoral» (data-cat="santoral").
+      -->
+      <section class="news santoral" data-section="santoral">
+        <h2>Cumpleaños y santoral del día</h2>
+        <div class="grid" style="grid-template-columns: 1fr;">
+          <article class="card" data-cat="santoral" data-text="cumpleanos y santoral del dia sabado 26 de diciembre de 2026 san esteban protomartir san zosimo san dionisio papas feliz cumpleanos onomastico">
+            <p class="agenda-fecha">Sábado 26 de diciembre de 2026</p>
+            <h3>San Esteban, protomártir</h3>
+            <p>Hoy la Iglesia católica celebra a San Esteban, uno de los siete diáconos elegidos por los apóstoles y el primer mártir cristiano, por eso se le llama protomártir. También se celebran, entre otros, San Zósimo y San Dionisio, papas.</p>
+            <p class="cumple">¡Feliz cumpleaños a quienes hoy cumplen años! Y felicidades también a quienes llevan los nombres de Esteban, Zósimo y Dionisio en su día: que lo pasen con salud, en familia y con mucha alegría.</p>
+            <div class="meta"><span class="src">Santoral católico</span><span>26 de diciembre</span></div>
+            <a class="read-link" href="https://www.franciscanos.org/agnofranciscano/m12/dia1226.html" target="_blank" rel="noopener">Ver el santoral del 26 de diciembre en el Año Cristiano Franciscano →</a>
+          </article>
+        </div>
+      </section>
 
       <!-- Encuesta del día: pregunta sencilla del día. El Portal es una página estática y no suma votos de todos los visitantes: nunca mostrar porcentajes ni resultados inventados. -->
       <section class="news encuesta" data-section="encuesta">
@@ -1472,7 +1595,7 @@ Que te vigila...»</blockquote>
       <div class="share-box">
         <h2>Texto listo para publicar en Facebook</h2>
         <p>Copia este texto y pégalo en la publicación junto con el enlace de este portal.</p>
-        <pre class="share-text" id="shareText">Portal de Noticias de Nayarit — sábado 26 de diciembre de 2026. Hoy: Morena suma seis coordinaciones municipales aprobadas en Nayarit; cinco registros del 25 de diciembre se suman a Bahía de Banderas: Tepic, Compostela, San Blas, Acaponeta y Rosamorada, y en Acaponeta la coordinadora es Aida Jetzabel Fonseca Medina. Además: el Congreso de Nayarit prohibirá la mediación en casos de violencia familiar y tipificará la violencia vicaria; fuerzas federales inhabilitaron dos laboratorios clandestinos en Mezcalitos, Bahía de Banderas; y en deportes, Jaguares y Charros juegan hoy sábado en Tepic a las 18:00 h, tiempo de Nayarit. Clima de hoy: Acaponeta 33°/15 °C, soleado; Tepic 28°/13 °C, soleado, sin lluvia. Dólar FIX de referencia de Banxico: 19.8510 pesos. 25 notas de Acaponeta, Nayarit, México y el mundo, con clima, precios, agenda, encuesta, sopa de letras y el resumen en audio del día. Compártelo con tu familia y tus amigos y suscríbete a mi canal de YouTube. Una colección de información de medios de Nayarit y una aportación del Ing. Francisco Piña Herrera.
+        <pre class="share-text" id="shareText">Portal de Noticias de Nayarit — sábado 26 de diciembre de 2026. Hoy: Morena suma seis coordinaciones municipales aprobadas en Nayarit; cinco registros del 25 de diciembre se suman a Bahía de Banderas: Tepic, Compostela, San Blas, Acaponeta y Rosamorada, y en Acaponeta la coordinadora es Aida Jetzabel Fonseca Medina. Además: el Congreso de Nayarit prohibirá la mediación en casos de violencia familiar y tipificará la violencia vicaria; fuerzas federales inhabilitaron dos laboratorios clandestinos en Mezcalitos, Bahía de Banderas; y en deportes, Jaguares y Charros juegan hoy sábado en Tepic a las 18:00 h, tiempo de Nayarit. Lo último, actualizado al mediodía con 4 notas nuevas: volcadura en la 15D, tramo Rosamorada–Acaponeta; presunto feminicidio en Tepic; llamado a vacunarse contra enfermedades respiratorias; y sentencia de 7 años y medio de prisión a Roberto Sandoval. Clima de hoy: Acaponeta 33°/15 °C, soleado; Tepic 28°/13 °C, soleado, sin lluvia. Dólar FIX de referencia de Banxico: 19.8510 pesos. 29 notas de Acaponeta, Nayarit, México y el mundo, con clima, precios, agenda, encuesta, sopa de letras y el resumen en audio del día. Compártelo con tu familia y tus amigos y suscríbete a mi canal de YouTube. Una colección de información de medios de Nayarit y una aportación del Ing. Francisco Piña Herrera.
 https://muse.ai/s/portal-de-noticias-de-nayarit-xmr6xhumfyxyvxe/rn7TJeAspUHN3q5HXMT3Y-l0o7scZJ_rgmIxqqTvUJU
 Directorio de Botaneros y Antojitos de Acaponeta, con 54 lugares para comer: /acaponeta-nayarit/botaneros/
 Directorio de Acaponeta, oficinas públicas y números de emergencia: /acaponeta-nayarit/directorio/
@@ -1500,10 +1623,13 @@ Y el resumen diario en video, en mi canal de YouTube: https://www.youtube.com/@f
           <li>N+</li>
           <li>NNC</li>
           <li>Mural</li>
-          <li>Ecos del Nayar (agenda)</li>
+          <li>Ecos del Nayar</li>
+          <li>Telediario</li>
+          <li>Meganoticias</li>
           <li>En Nayarit (agenda)</li>
           <li>Puerta Norte (frase del día)</li>
-          <li>Weather.com (clima)</li>
+          <li>Weather.com (clima de hoy y de la semana)</li>
+          <li>Año Cristiano Franciscano (santoral del día)</li>
           <li>Comisión Nacional de Energía — CNE (gasolina)</li>
           <li>Banxico / Diario Oficial de la Federación (dólar)</li>
         </ul>
